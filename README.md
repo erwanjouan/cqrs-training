@@ -887,3 +887,4 @@ If you are new to these patterns, work through the code in this order:
 - Add a third bounded context (e.g. `inventory/`) and implement cross-context communication via domain events.
 - Persist the events themselves (event store) and rebuild a projection from scratch by replaying them.
 # cqrs-training
+# cqrs-training
